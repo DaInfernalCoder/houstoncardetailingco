@@ -5,7 +5,7 @@ Dependency-free marketing website for Bayou Gleam Mobile Auto Detailing in Houst
 ## Contact
 
 - Phone: +1 346-509-3342
-- Online appointments: https://cal.com/sumitdatta/auto-detail-service
+- Online appointments: https://houstoncardetailingco.shop/scheduling
 - Domain: https://houstoncardetailingco.shop
 
 ## Local preview

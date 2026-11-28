@@ -11,7 +11,7 @@ Build and launch a polished mobile auto detailing website and Google Business Pr
 - Primary market: Houston, Texas
 - Street address: 12231 Beauregard Dr, Houston, TX 77024
 - Phone: +1 346-509-3342
-- Booking link: https://cal.com/sumitdatta/auto-detail-service
+- Booking link: https://houstoncardetailingco.shop/scheduling
 - Domain: `houstoncardetailingco.shop`
 - GitHub repository: https://github.com/DaInfernalCoder/bayou-gleam-detailing
 - Vercel project: https://vercel.com/dainfernalcoders-projects/bayou-gleam-detailing
