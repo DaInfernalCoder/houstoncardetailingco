@@ -1,27 +1,47 @@
 # Houston Mobile Car Detailing Co
 
-> Appointment-based mobile car detailing in Houston, Texas.
+> Appointment-based mobile car detailing for families and commuters in the Memorial Villages, Memorial City and Town and Country areas of west Houston, Texas.
 
-## Primary pages
-- [Homepage](https://houstoncardetailingco.shop/): Business, service, pricing, process, and contact information.
-- [Services](https://houstoncardetailingco.shop/#services): Interior, exterior, and complete vehicle detailing options.
-- [Local service information](https://houstoncardetailingco.shop/#local-detailing): How mobile detailing works in Houston.
-
-## Verified business facts
-- Business name: Houston Mobile Car Detailing Co
-- Primary service area: Houston, Texas
-- Telephone: +1 346-509-3342
-- Service: Appointment-based mobile car detailing
+## Key facts
+- Business: Houston Mobile Car Detailing Co
+- Address: 12231 Beauregard Dr, Houston, TX 77024
+- Phone: +1 346-509-3342
 - Booking: https://houstoncardetailingco.shop/scheduling
-- Google review profile: https://g.page/r/CanDEZOemDqSEBM/review
+- Services: interior car detailing, exterior car detailing, mobile car wash, headlight restoration
+- Neighborhoods: Memorial Villages, Memorial City, Town and Country
+- Pricing on the home page: Basic Detail $200, Premium Detail $250, Exterior Wash add-on $50
 
-<!-- SEO-NEXT:START -->
-## Expanded pages
-- [Services](https://houstoncardetailingco.shop/services/)
-- [Interior Car Detailing](https://houstoncardetailingco.shop/services/interior-car-detailing/)
-- [Exterior Car Detailing](https://houstoncardetailingco.shop/services/exterior-car-detailing/)
-- [Mobile Car Wash](https://houstoncardetailingco.shop/services/mobile-car-wash/)
-- [Headlight Restoration & Polishing](https://houstoncardetailingco.shop/services/headlight-restoration/)
-- [About](https://houstoncardetailingco.shop/about/)
-- [Contact](https://houstoncardetailingco.shop/contact/)
-<!-- SEO-NEXT:END -->
+## Core pages
+- [Home](https://houstoncardetailingco.shop/)
+- [Interior Car Detailing in Houston, TX](https://houstoncardetailingco.shop/services/interior-car-detailing/)
+- [Exterior Car Detailing in Houston, TX](https://houstoncardetailingco.shop/services/exterior-car-detailing/)
+- [Mobile Car Wash in Houston, TX](https://houstoncardetailingco.shop/services/mobile-car-wash/)
+- [Headlight Polishing in Houston, TX](https://houstoncardetailingco.shop/services/headlight-restoration/)
+- [Mobile Car Detailing Services in Houston, TX](https://houstoncardetailingco.shop/services/)
+- [Mobile Car Detailing in the Memorial Villages, Houston TX](https://houstoncardetailingco.shop/locations/memorial-villages-houston-tx/)
+- [Mobile Car Detailing in Memorial City, Houston TX](https://houstoncardetailingco.shop/locations/memorial-city-houston-tx/)
+- [Mobile Car Detailing in Town and Country, Houston TX](https://houstoncardetailingco.shop/locations/town-and-country-houston-tx/)
+- [Houston Detailing Locations](https://houstoncardetailingco.shop/locations/)
+- [Mobile Car Detailing Cost in Houston: What You Pay For](https://houstoncardetailingco.shop/blog/mobile-car-detailing-cost-in-houston/)
+- [How to Clean a Family SUV After Sports Season](https://houstoncardetailingco.shop/blog/how-to-clean-a-family-suv-after-sports-season/)
+- [How to Choose a Mobile Car Detailer in Houston](https://houstoncardetailingco.shop/blog/how-to-choose-a-mobile-car-detailer-in-houston/)
+- [Car Care Blog for Houston Drivers](https://houstoncardetailingco.shop/blog/)
+- [About Houston Mobile Car Detailing Co](https://houstoncardetailingco.shop/about/)
+- [Contact Houston Mobile Car Detailing Co](https://houstoncardetailingco.shop/contact/)
+- [Customer Reviews](https://houstoncardetailingco.shop/reviews/)
+- [Photo Gallery](https://houstoncardetailingco.shop/gallery/)
+- [FAQ](https://houstoncardetailingco.shop/faq/)
+
+## Service pages in each neighborhood
+- [Interior Detailing in Memorial Villages, TX](https://houstoncardetailingco.shop/locations/memorial-villages-houston-tx/interior-car-detailing-memorial-villages/)
+- [Exterior Detailing in Memorial Villages, TX](https://houstoncardetailingco.shop/locations/memorial-villages-houston-tx/exterior-car-detailing-memorial-villages/)
+- [Mobile Car Wash in Memorial Villages, TX](https://houstoncardetailingco.shop/locations/memorial-villages-houston-tx/mobile-car-wash-memorial-villages/)
+- [Headlight Polishing in Memorial Villages, TX](https://houstoncardetailingco.shop/locations/memorial-villages-houston-tx/headlight-restoration-memorial-villages/)
+- [Interior Detailing in Memorial City, TX](https://houstoncardetailingco.shop/locations/memorial-city-houston-tx/interior-car-detailing-memorial-city/)
+- [Exterior Detailing in Memorial City, TX](https://houstoncardetailingco.shop/locations/memorial-city-houston-tx/exterior-car-detailing-memorial-city/)
+- [Mobile Car Wash in Memorial City, TX](https://houstoncardetailingco.shop/locations/memorial-city-houston-tx/mobile-car-wash-memorial-city/)
+- [Headlight Polishing in Memorial City, TX](https://houstoncardetailingco.shop/locations/memorial-city-houston-tx/headlight-restoration-memorial-city/)
+- [Interior Detailing in Town and Country, TX](https://houstoncardetailingco.shop/locations/town-and-country-houston-tx/interior-car-detailing-town-and-country/)
+- [Exterior Detailing in Town and Country, TX](https://houstoncardetailingco.shop/locations/town-and-country-houston-tx/exterior-car-detailing-town-and-country/)
+- [Mobile Car Wash in Town and Country, TX](https://houstoncardetailingco.shop/locations/town-and-country-houston-tx/mobile-car-wash-town-and-country/)
+- [Headlight Polishing in Town and Country, TX](https://houstoncardetailingco.shop/locations/town-and-country-houston-tx/headlight-restoration-town-and-country/)

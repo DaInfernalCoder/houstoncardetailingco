@@ -1,5 +1,39 @@
 {
-  "config": {},
+  "config": {
+    "cleanUrls": true,
+    "trailingSlash": true,
+    "headers": [
+      {
+        "source": "/(.*)",
+        "headers": [
+          {
+            "key": "Strict-Transport-Security",
+            "value": "max-age=31536000; includeSubDomains"
+          },
+          {
+            "key": "X-Content-Type-Options",
+            "value": "nosniff"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "SAMEORIGIN"
+          },
+          {
+            "key": "Referrer-Policy",
+            "value": "strict-origin-when-cross-origin"
+          },
+          {
+            "key": "Permissions-Policy",
+            "value": "camera=(), microphone=(), geolocation=()"
+          },
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
+          }
+        ]
+      }
+    ]
+  },
   "domains": [
     {
       "name": "www.houstoncardetailingco.shop",
@@ -31,29 +65,67 @@
     }
   ],
   "files": [
+    "/7b4d2e91c8a54f3d9e60b1a7c2d83f45.txt",
     "/about/index.html",
     "/assets/favicon.svg",
     "/assets/hero-wet-black-car.jpg",
+    "/assets/hero-wet-black-car.webp",
     "/assets/interior-care.jpg",
+    "/assets/interior-care.webp",
     "/assets/interior-night.jpg",
+    "/assets/interior-night.webp",
     "/assets/logo-light.svg",
     "/assets/logo.svg",
+    "/assets/photos/co-brush.webp",
+    "/assets/photos/co-classic-sedan.webp",
+    "/assets/photos/co-interior-night.webp",
+    "/assets/photos/co-polish.webp",
+    "/assets/photos/co-waterline.webp",
+    "/assets/photos/co-wet-black-car.webp",
+    "/assets/photos/co-wheel-wash.webp",
+    "/assets/photos/co-wheel-wipe.webp",
     "/assets/polish-reflection.jpg",
+    "/assets/polish-reflection.webp",
     "/assets/waterline-detail.jpg",
+    "/assets/waterline-detail.webp",
     "/assets/wheel-wash.jpg",
+    "/assets/wheel-wash.webp",
+    "/blog/how-to-choose-a-mobile-car-detailer-in-houston/index.html",
+    "/blog/how-to-clean-a-family-suv-after-sports-season/index.html",
+    "/blog/index.html",
+    "/blog/mobile-car-detailing-cost-in-houston/index.html",
     "/contact/index.html",
+    "/faq/index.html",
+    "/gallery/index.html",
     "/index.html",
     "/llms.txt",
+    "/locations/index.html",
+    "/locations/memorial-city-houston-tx/exterior-car-detailing-memorial-city/index.html",
+    "/locations/memorial-city-houston-tx/headlight-restoration-memorial-city/index.html",
+    "/locations/memorial-city-houston-tx/index.html",
+    "/locations/memorial-city-houston-tx/interior-car-detailing-memorial-city/index.html",
+    "/locations/memorial-city-houston-tx/mobile-car-wash-memorial-city/index.html",
+    "/locations/memorial-villages-houston-tx/exterior-car-detailing-memorial-villages/index.html",
+    "/locations/memorial-villages-houston-tx/headlight-restoration-memorial-villages/index.html",
+    "/locations/memorial-villages-houston-tx/index.html",
+    "/locations/memorial-villages-houston-tx/interior-car-detailing-memorial-villages/index.html",
+    "/locations/memorial-villages-houston-tx/mobile-car-wash-memorial-villages/index.html",
+    "/locations/town-and-country-houston-tx/exterior-car-detailing-town-and-country/index.html",
+    "/locations/town-and-country-houston-tx/headlight-restoration-town-and-country/index.html",
+    "/locations/town-and-country-houston-tx/index.html",
+    "/locations/town-and-country-houston-tx/interior-car-detailing-town-and-country/index.html",
+    "/locations/town-and-country-houston-tx/mobile-car-wash-town-and-country/index.html",
     "/portfolio-components.css",
     "/portfolio-components.js",
+    "/reviews/index.html",
     "/robots.txt",
     "/script.js",
-    "/seo-pages.css",
     "/services/exterior-car-detailing/index.html",
     "/services/headlight-restoration/index.html",
     "/services/index.html",
     "/services/interior-car-detailing/index.html",
     "/services/mobile-car-wash/index.html",
+    "/site-theme.css",
     "/sitemap.xml",
     "/styles.css"
   ]
