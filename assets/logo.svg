@@ -7,7 +7,7 @@
     <path d="M26 69C46 78 72 77 94 66" stroke="#2D7182" stroke-width="3" opacity=".72"/>
   </g>
   <g fill="#DCE7E8">
-    <text x="145" y="54" font-family="Bricolage Grotesque, Arial Narrow, Arial, sans-serif" font-size="44" font-weight="750" letter-spacing="-1.5">Houston Mobile Car Detailing Co</text>
+    <text x="145" y="54" font-family="Bricolage Grotesque, Arial Narrow, Arial, sans-serif" font-size="44" font-weight="750" letter-spacing="-1.5" textLength="395" lengthAdjust="spacingAndGlyphs">Houston Mobile Car Detailing Co</text>
     <text x="148" y="82" font-family="IBM Plex Mono, Menlo, monospace" font-size="12" font-weight="500" letter-spacing="3.2">MOBILE AUTO DETAILING</text>
   </g>
 </svg>
